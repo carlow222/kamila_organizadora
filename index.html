@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos Mágicos Kamila | Celebraciones Inolvidables</title>
+    <meta name="description"
+        content="Transformamos tus ideas en celebraciones inolvidables. Decoración, ambientación y alquiler de espacios para eventos sociales y corporativos.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <p class="splash-phrase">🎉 Bienvenidos a</p>
+            <h1 class="splash-title">Eventos Mágicos Kamila</h1>
+            <p class="splash-sub">Transformamos tus ideas en celebraciones inolvidables, llenas de magia, elegancia y
+                emoción.</p>
+            <p class="splash-sub">Decoración, ambientación y alquiler de espacios para hacer de cada evento un recuerdo
+                eterno.</p>
+            <button id="enter-btn" class="btn btn-primary">💜 Entrar �<n/button>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden initially) -->
+    <div id="main-content" class="hidden">
+
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="#" class="logo" data-page="inicio">
+                    <img src="https://res.cloudinary.com/dcvlxzwsn/image/upload/v1764386060/WhatsApp_Image_2025-11-28_at_22.04.45_ba515ded_gmd4kn.jpg" alt="Eventos Mágicos Kamila" class="logo-img">
+                    <span class="logo-text">Eventos Mágicos Kamila</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#" data-page="inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#" data-page="quienes-somos" class="nav-link">Quiénes somos</a></li>
+                    <li><a href="#" data-page="servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#" data-page="proceso" class="nav-link">Nuestro proceso</a></li>
+                    <li><a href="#" data-page="contacto" class="nav-link btn-nav">Contacto</a></li>
+                </ul>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Dynamic Content Container -->
+        <div id="page-content" class="page-content">
+            <!-- Content will be loaded dynamically here -->
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container footer-content">
+                <div class="footer-brand">
+                    <h3>Eventos Mágicos Kamila</h3>
+                    <p>Transformamos tus ideas en celebraciones inolvidables.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Eventos Mágicos Kamila — Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
